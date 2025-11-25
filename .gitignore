@@ -1,0 +1,22 @@
+# Pliki tymczasowe edytorów
+*.swp
+*.swo
+*~
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Node.js (jeśli użyjesz npm / node_modules)
+node_modules/
+
+# Logi
+*.log
+
+# Pliki build (jeśli w przyszłości będziesz kompilować)
+dist/
+build/
+
+# VS Code settings
+.vscode/
+

@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+#game-container {
+  display: flex;
+  gap: 40px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(5, 80px);
+  grid-gap: 5px;
+}
+
+.hex {
+  width: 80px;
+  height: 70px;
+  background-color: lightgray;
+  clip-path: polygon(
+    50% 0%,
+    93% 25%,
+    93% 75%,
+    50% 100%,
+    7% 75%,
+    7% 25%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+#available-hexes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.available-hex {
+  width: 60px;
+  height: 50px;
+  clip-path: polygon(
+    50% 0%,
+    93% 25%,
+    93% 75%,
+    50% 100%,
+    7% 75%,
+    7% 25%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
